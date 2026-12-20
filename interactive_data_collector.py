@@ -1,0 +1,13 @@
+print("welcome to the Interactive data collector")
+i = input("Enter your name: ")
+y = int(input("enter your age: "))
+j = float(input("Enter your height in meters: "))
+k = int(input("enter your favorite number: "))
+
+print()
+print("thank you! Here is the information you entered:\n")
+print("Name:", i)
+print("Age:", y)
+print("Height:", j)
+print("Favorite Number:", k)
+print("thank you for using the Interactive data collector!")
